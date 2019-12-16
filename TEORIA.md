@@ -30,7 +30,9 @@ Per realizzare un socket di tipo Datagram, si devono sviluppare le seguenti istr
 * Il client riceve i dati e chiude il socket.
 Nella programmazione in Java si utilizza la classe Java DatagramSocket.
 
+# DATAGRAMPACKET
 
+Un DatagramPacket è un messaggio che può essere inviato o ricevuto. Se invii più pacchetti, potrebbe arrivare in qualsiasi ordine. Inoltre, la consegna dei pacchetti non è garantita.
 
 
 
