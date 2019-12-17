@@ -2,10 +2,16 @@
 
 Il lato client è composto da 3 classi:
 * CLIENTUDP ----> classe principale la quale esegue il progetto;
-In questa classe principalmente avviene la connessione del client con il server.
+
+**_In questa classe principalmente avviene la connessione del client con il server._**
+
+
 
 * SENDclient ----> classe che comprende un UDP SOCKET e che ha il compito di inviare i messaggi;
- Questa classe ha il compito di impacchettare il messaggio che si vuole mandare e successivamente di mandarlo.
+
+**_Questa classe ha il compito di impacchettare il messaggio che si vuole mandare e successivamente di mandarlo._**
+
+
 
 * RECEIVEclient ----> classe che comprende un UDP SOCKET e che ha il compito di ricevere e leggere i messaggi;
  Questa classe ha il compito di ricevere il messaggio impacchettato e deve essere in grado di poterlo leggere in maniera adeguata.
